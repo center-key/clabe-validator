@@ -79,7 +79,7 @@ describe('Current number of banks and cities', () => {
 
    it('is correct ' + counts, () => {
       const actual =   { banks: numBanks, cities: numCities };
-      const expected = { banks: 138,      cities: 884 };  //update this line when adding a new bank or city
+      const expected = { banks: 148,      cities: 884 };  //update this line when adding a new bank or city
       assertDeepStrictEqual(actual, expected);
       });
 
@@ -91,8 +91,10 @@ describe('Newly added or modified banks and cities', () => {
    const newBanks = [  //insert any new or changed banks below
       { code: 152, tag: 'BANCREA',         name: 'Banco Bancrea, Institución de Banca Múltiple' },
       { code: 159, tag: 'BANK OF CHINA',   name: 'Bank of China México' },
+      { code: 170, tag: 'REVOLUT BANK',    name: 'Revolut Bank, S.A., Institución de Banca Múltiple' },
       { code: 602, tag: 'MASARI',          name: 'Masari Casa de Bolsa' },
       { code: 638, tag: 'NU MEXICO',       name: 'Nu México Financiera (Nubank)' },
+      { code: 660, tag: 'ALTOR',           name: 'Altor' },
       { code: 661, tag: 'ALTERNATIVOS',    name: 'Servicios Financieros Alternativos (Klar)' },
       { code: 674, tag: 'AXA',             name: 'AXA Seguros' },
       { code: 677, tag: 'CAJA POP MEXICA', name: 'Caja Popular Mexicana' },
@@ -102,10 +104,18 @@ describe('Newly added or modified banks and cities', () => {
       { code: 703, tag: 'TESORED',         name: 'Tesored' },
       { code: 706, tag: 'ARCUS',           name: 'Arcus Financial Intelligence' },
       { code: 710, tag: 'NVIO',            name: 'NVIO Pagos México' },
+      { code: 714, tag: 'PPBALANCEMX',     name: 'PPBALANCEMX' },
+      { code: 715, tag: 'CASHI CUENTA',    name: 'Cashi Cuenta' },
+      { code: 720, tag: 'MEXPAGO',         name: 'MexPago' },
       { code: 721, tag: 'ALBO',            name: 'albo' },
       { code: 722, tag: 'MERCADO PAGO W',  name: 'Mercado Pago W' },
       { code: 723, tag: 'CUENCA',          name: 'Cuenca' },
+      { code: 725, tag: 'COOPDESARROLLO',  name: 'COOPDESARROLLO' },
+      { code: 727, tag: 'TRANSFER DIRECT', name: 'Transfer Directo' },
       { code: 728, tag: 'SPIN',            name: 'SPIN by OXXO' },
+      { code: 729, tag: 'DEP Y PAG DIG',   name: 'Dep y Pag Dig' },
+      { code: 730, tag: 'CLIP',            name: 'Clip' },
+      { code: 738, tag: 'FINTOC',          name: 'Fintoc' },
       { code: 846, tag: 'STP',             name: 'Sistema de Transferencias y Pagos STP' },
       ];
    const newCities = [  //insert any new or changed cities below
