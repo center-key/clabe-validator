@@ -89,9 +89,9 @@ describe('Current number of banks and cities', () => {
 describe('Newly added or modified banks and cities', () => {
 
    const newBanks = [  //insert any new or changed banks below
-      { code: 152, tag: 'BANCREA',         name: 'Banco Bancrea, Institución de Banca Múltiple' },
+      { code: 152, tag: 'BANCREA',         name: 'Banco Bancrea' },
       { code: 159, tag: 'BANK OF CHINA',   name: 'Bank of China México' },
-      { code: 170, tag: 'REVOLUT BANK',    name: 'Revolut Bank, S.A., Institución de Banca Múltiple' },
+      { code: 170, tag: 'REVOLUT BANK',    name: 'Revolut Bank' },
       { code: 602, tag: 'MASARI',          name: 'Masari Casa de Bolsa' },
       { code: 638, tag: 'NU MEXICO',       name: 'Nu México Financiera (Nubank)' },
       { code: 660, tag: 'ALTOR',           name: 'Altor' },

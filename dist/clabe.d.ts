@@ -1,4 +1,4 @@
-//! clabe-validator v3.2.2 ~~ https://github.com/center-key/clabe-validator ~~ MIT License
+//! clabe-validator v3.3.0 ~~ https://github.com/center-key/clabe-validator ~~ MIT License
 
 export type ClabeBank = {
     tag?: string;
